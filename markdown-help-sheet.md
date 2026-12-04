@@ -1,8 +1,6 @@
-# Markdown Cheat Sheet
+# Markdown Help Sheet
 
-Thanks for visiting [The Markdown Guide](https://www.markdownguide.org)!
-
-This Markdown cheat sheet provides a quick overview of all the Markdown syntax elements. It can’t cover every edge case, so if you need more information about any of these elements, refer to the reference guides for [basic syntax](https://www.markdownguide.org/basic-syntax/) and [extended syntax](https://www.markdownguide.org/extended-syntax/).
+--> [The Markdown Guide](https://www.markdownguide.org)
 
 ## Basic Syntax
 
@@ -14,6 +12,8 @@ These are the elements outlined in John Gruber’s original design document. All
 ## H2
 ### H3
 #### H4
+##### H5
+###### H6
 
 ### Bold
 
@@ -26,6 +26,8 @@ These are the elements outlined in John Gruber’s original design document. All
 ### Blockquote
 
 > blockquote
+
+> > nested block quote
 
 ### Ordered List
 
