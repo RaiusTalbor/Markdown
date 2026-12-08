@@ -1,2 +1,2 @@
 # Markdown
-Lernen, Üben, testen
+Lernen, üben, testen

@@ -61,6 +61,10 @@ These are the elements outlined in John Gruber’s original design document. All
 
 These elements extend the basic syntax by adding additional features. Not all Markdown applications support these elements.
 
+### Linebreak
+
+Two or more spaces at end of line.
+
 ### Table
 
 | Syntax | Description |
@@ -120,3 +124,7 @@ H~2~O
 ### Superscript
 
 X^2^
+
+### HTML-Syntax
+
+supported
