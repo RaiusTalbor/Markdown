@@ -67,19 +67,19 @@ Two or more spaces at end of line.
 
 ### More blockquotes
 
-> [!TIP] Title
+> [!TIP]
 > Tip
 
-> [!WARNING] Title
+> [!WARNING]
 > Warning
 
-> [!CAUTION] Title
+> [!CAUTION]
 > Caution
 
-> [!IMPORTANT] Title
+> [!IMPORTANT]
 > Important
 
-> [!NOTE] Title
+> [!NOTE]
 > Note
 
 - in text below other Markdown-Syntax possible
