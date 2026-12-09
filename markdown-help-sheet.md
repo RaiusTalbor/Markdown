@@ -65,6 +65,26 @@ These elements extend the basic syntax by adding additional features. Not all Ma
 
 Two or more spaces at end of line.
 
+### More blockquotes
+
+> [!TIP] Title
+> Tip
+
+> [!WARNING] Title
+> Warning
+
+> [!CAUTION] Title
+> Caution
+
+> [!IMPORTANT] Title
+> Important
+
+> [!NOTE] Title
+> Note
+
+- in text below other Markdown-Syntax possible
+- no : behind marker ([])
+
 ### Table
 
 | Syntax | Description |
@@ -124,6 +144,17 @@ H~2~O
 ### Superscript
 
 X^2^
+
+### References in same document
+
+--> for table of contents: in Visual Studio Code extension "Markdown for all" --> cmd: "Create Table of Contents"
+
+[This text is shown](#html-syntax)
+
+Slug (last part of syntax):
+- minor letters
+- every space to "-"
+- no punctuation marks (.,;?!)
 
 ### HTML-Syntax
 
