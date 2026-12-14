@@ -147,7 +147,7 @@ X^2^
 
 ### References in same document
 
---> for table of contents: in Visual Studio Code extension "Markdown for all" --> cmd: "Create Table of Contents"
+--> for table of contents automatically: in Visual Studio Code extension "Markdown for all" --> cmd: "Create Table of Contents"
 
 [This text is shown](#html-syntax)
 
