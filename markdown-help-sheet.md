@@ -102,6 +102,16 @@ Two or more spaces at end of line.
 }
 ```
 
+### Code Block with Syntax Highlight
+
+```JSON
+{
+  "firstName": "John",
+  "lastName": "Smith",
+  "age": 25
+}
+```
+
 ### Footnote
 
 Here's a sentence with a footnote. [^1]
