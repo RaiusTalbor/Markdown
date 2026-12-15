@@ -92,6 +92,13 @@ Two or more spaces at end of line.
 | Header | Title |
 | Paragraph | Text |
 
+text align: with : on left or right side:
+
+| Syntax | Description |
+| ---: | ---: |
+| Header | Title |
+| Paragraph | Text |
+
 ### Fenced Code Block
 
 ```
